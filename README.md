@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
+### DATE: 02-12-2025
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -48,20 +48,19 @@
 ###   3.	Move the z-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the z-axis assembly.
 
 ## OUTPUT
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/3b394ffa-4aea-4e56-a12b-eccab47afee5)
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/cf47ce68-c7b4-4cbc-b57f-ccd68b7bcbb7)
+<img width="1028" height="896" alt="Screenshot 2026-12-02 165827" src="https://github.com/user-attachments/assets/2a1d982d-babd-490e-9ab5-aff4be3feae6" />
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/803397cb-5685-4bc2-82c2-6b1d1e3a2eec)
+<img width="721" height="772" alt="Screenshot 2026-12-02 165853" src="https://github.com/user-attachments/assets/39e3ec82-ebc9-4773-8660-cf45a09a3d7e" />
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/45ac4da8-f236-4e23-b0ce-a77aac6ac8b0)
+<img width="850" height="782" alt="Screenshot 2026-12-02 165906" src="https://github.com/user-attachments/assets/5202f441-6aaa-4f6a-973c-69382e076d74" />
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
+<img width="1087" height="878" alt="Screenshot 2026-12-02 165937" src="https://github.com/user-attachments/assets/91fd4daf-9915-4852-b90d-717fbd4f7720" />
 
-## Output:
+<img width="1070" height="870" alt="Screenshot 2026-12-02 170016" src="https://github.com/user-attachments/assets/6fc851db-80bb-452a-848c-cf2b3f64d6eb" />
 
-### Name: 
-### Register Number:
+### Name: KANIMOZHI K N
+### Register Number: 212225230126
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
